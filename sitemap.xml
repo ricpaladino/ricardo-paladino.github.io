@@ -2,25 +2,46 @@
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- PAGINE PRINCIPALI -->
+
   <url>
     <loc>https://drpaladino.com/</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://drpaladino.com/chi-sono.html</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://drpaladino.com/piede-caviglia.html</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
   <url>
     <loc>https://drpaladino.com/blog.html</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
+
+  <!-- PATOLOGIE DEL PIEDE -->
 
   <url>
     <loc>https://drpaladino.com/blog/alluce-valgo.html</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
+
+  <url>
+    <loc>https://drpaladino.com/blog/fascite-plantare.html</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+
+  <url>
+    <loc>https://drpaladino.com/blog/dolore-tallone.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+
+  <!-- PATOLOGIE DELLA CAVIGLIA -->
 
   <url>
     <loc>https://drpaladino.com/blog/instabilita-caviglia.html</loc>
@@ -28,18 +49,22 @@
   </url>
 
   <url>
-    <loc>https://drpaladino.com/blog/fascite-plantare.html</loc>
-    <lastmod>2026-08-24</lastmod>
-  </url>
-
-  <url>
-    <loc>https://drpaladino.com/blog/dolore-tallone.html</loc>
-    <lastmod>2026-08-24</lastmod>
-  </url>
-
-  <url>
     <loc>https://drpaladino.com/blog/frattura-caviglia.html</loc>
     <lastmod>2026-08-24</lastmod>
+  </url>
+
+  <!-- TENDINI E SPORT -->
+
+  <url>
+    <loc>https://drpaladino.com/blog/tendinopatia-tendine-achille.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+
+  <!-- CHIRURGIA DEL PIEDE E DELLA CAVIGLIA -->
+
+  <url>
+    <loc>https://drpaladino.com/blog/artroscopia-caviglia.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
 </urlset>
