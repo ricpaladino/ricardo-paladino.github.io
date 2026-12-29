@@ -35,43 +35,74 @@ if (['drpaladino.com', 'www.drpaladino.com'].includes(window.location.hostname))
 @media(max-width:1000px){.conditions-hero .hero-grid{gap:35px}.conditions-hero .hero-summary{padding-left:26px}}
 @media(max-width:760px){.conditions-hero{padding:46px 0}.conditions-hero .hero-grid{grid-template-columns:1fr;gap:28px}.conditions-hero h1{font-size:clamp(2.65rem,9vw,4rem)}.conditions-hero .hero-summary{border-left:0;padding-left:0}.conditions-hero .hero-lead{max-width:560px}.conditions-nav{gap:12px 22px}.conditions-grid{margin-top:30px}.condition-list a,.condition-list span{padding:13px 0}}
 </style>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Person",
       "@id": "https://drpaladino.com/#person",
       "name": "Ricardo Paladino Marques de Paula",
+      "givenName": "Ricardo",
+      "familyName": "Paladino Marques de Paula",
       "honorificPrefix": "Dr.",
-      "url": "https://drpaladino.com/",
+      "alternateName": [
+        "Ricardo Paladino",
+        "Dr. Ricardo Paladino",
+        "Ricardo Paladino MP",
+        "Dr. Ricardo Paladino Marques de Paula"
+      ],
+      "url": "https://drpaladino.com/chi-sono.html",
       "jobTitle": "Medico specializzando in Ortopedia e Traumatologia",
-      "description": "Medico specializzando in Ortopedia e Traumatologia presso l'Università degli Studi di Milano, con particolare interesse nelle patologie del piede e della caviglia.",
+      "description": "Ricardo Paladino è un medico specializzando in Ortopedia e Traumatologia presso l'Università degli Studi di Milano, con una formazione internazionale in Italia, Brasile e Stati Uniti e particolare interesse per le patologie e la chirurgia del piede e della caviglia.",
+      "knowsLanguage": [
+        "it",
+        "pt",
+        "en",
+        "es"
+      ],
       "knowsAbout": [
         "Ortopedia e Traumatologia",
         "Ortopedia del piede e della caviglia",
-        "Patologie del piede",
-        "Patologie della caviglia",
-        "Traumatologia del piede e della caviglia"
+        "Chirurgia del piede e della caviglia",
+        "Traumatologia del piede e della caviglia",
+        "Artroscopia di caviglia",
+        "Biomeccanica del piede",
+        "Patologie dell'avampiede",
+        "Alluce valgo",
+        "Instabilità cronica di caviglia",
+        "Lesioni osteocondrali dell'astragalo",
+        "Fratture di caviglia",
+        "Fascite plantare",
+        "Tendinopatia achillea",
+        "Traumatologia sportiva"
       ],
       "alumniOf": [
         {
           "@type": "CollegeOrUniversity",
-          "name": "Università degli Studi di Pavia"
+          "name": "Università degli Studi di Pavia",
+          "url": "https://www.unipv.it/"
         },
         {
           "@type": "CollegeOrUniversity",
-          "name": "Universidade Federal de Santa Catarina"
+          "name": "Universidade Federal de Santa Catarina",
+          "alternateName": "UFSC",
+          "url": "https://ufsc.br/"
         }
       ],
       "affiliation": {
         "@type": "CollegeOrUniversity",
-        "name": "Università degli Studi di Milano"
+        "name": "Università degli Studi di Milano",
+        "alternateName": "Università Statale di Milano",
+        "url": "https://www.unimi.it/"
       },
       "sameAs": [
         "https://www.linkedin.com/in/ricardo-paladino-mp"
       ],
       "subjectOf": {
+        "@id": "https://drpaladino.com/chi-sono.html#webpage"
+      },
+      "mainEntityOfPage": {
         "@id": "https://drpaladino.com/chi-sono.html#webpage"
       }
     },
@@ -80,17 +111,27 @@ if (['drpaladino.com', 'www.drpaladino.com'].includes(window.location.hostname))
       "@id": "https://drpaladino.com/#website",
       "url": "https://drpaladino.com/",
       "name": "Dr. Ricardo Paladino",
+      "alternateName": [
+        "Ricardo Paladino",
+        "Dr. Paladino"
+      ],
       "inLanguage": "it-IT",
       "publisher": {
+        "@id": "https://drpaladino.com/#person"
+      },
+      "author": {
         "@id": "https://drpaladino.com/#person"
       }
     },
     {
-      "@type": "CollectionPage",
+      "@type": [
+        "CollectionPage",
+        "MedicalWebPage"
+      ],
       "@id": "https://drpaladino.com/piede-caviglia.html#webpage",
       "url": "https://drpaladino.com/piede-caviglia.html",
       "name": "Patologie del Piede e della Caviglia | Dr. Ricardo Paladino",
-      "description": "Patologie del piede e della caviglia: alluce valgo, dolore al tallone, instabilità e fascite plantare. Informazioni su diagnosi e possibilità di trattamento.",
+      "description": "Guida alle principali patologie del piede e della caviglia. Approfondimenti su sintomi, diagnosi, trattamenti conservativi, indicazioni chirurgiche e recupero funzionale.",
       "inLanguage": "it-IT",
       "isPartOf": {
         "@id": "https://drpaladino.com/#website"
@@ -98,19 +139,122 @@ if (['drpaladino.com', 'www.drpaladino.com'].includes(window.location.hostname))
       "author": {
         "@id": "https://drpaladino.com/#person"
       },
+      "publisher": {
+        "@id": "https://drpaladino.com/#person"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "Pazienti e familiari"
+      },
+      "specialty": {
+        "@id": "https://schema.org/Musculoskeletal"
+      },
       "about": [
         {
           "@type": "Thing",
-          "name": "Patologie del piede"
+          "name": "Ortopedia del piede e della caviglia"
         },
         {
           "@type": "Thing",
-          "name": "Patologie della caviglia"
+          "name": "Chirurgia del piede e della caviglia"
+        },
+        {
+          "@type": "Thing",
+          "name": "Traumatologia del piede e della caviglia"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Alluce valgo",
+          "alternateName": "Hallux valgus"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Fascite plantare",
+          "alternateName": "Plantar fasciitis"
+        },
+        {
+          "@type": "MedicalSignOrSymptom",
+          "name": "Dolore al tallone",
+          "alternateName": "Tallonite"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Instabilità di caviglia",
+          "alternateName": "Chronic ankle instability"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Frattura di caviglia",
+          "alternateName": "Ankle fracture"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Artroscopia di caviglia",
+          "alternateName": "Ankle arthroscopy"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Tendinopatia achillea",
+          "alternateName": "Achilles tendinopathy"
         }
       ],
+      "mainEntity": {
+        "@id": "https://drpaladino.com/piede-caviglia.html#elenco-guide"
+      },
       "breadcrumb": {
         "@id": "https://drpaladino.com/piede-caviglia.html#breadcrumb"
       }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://drpaladino.com/piede-caviglia.html#elenco-guide",
+      "name": "Guide alle patologie e ai trattamenti del piede e della caviglia",
+      "numberOfItems": 7,
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Alluce valgo",
+          "url": "https://drpaladino.com/blog/alluce-valgo.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Fascite plantare",
+          "url": "https://drpaladino.com/blog/fascite-plantare.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dolore al tallone",
+          "url": "https://drpaladino.com/blog/dolore-tallone.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Instabilità di caviglia",
+          "url": "https://drpaladino.com/blog/instabilita-caviglia.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Fratture della caviglia",
+          "url": "https://drpaladino.com/blog/frattura-caviglia.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Artroscopia di caviglia",
+          "url": "https://drpaladino.com/blog/artroscopia-caviglia.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Tendinopatia achillea",
+          "url": "https://drpaladino.com/blog/tendinopatia-tendine-achille.html"
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -131,7 +275,9 @@ if (['drpaladino.com', 'www.drpaladino.com'].includes(window.location.hostname))
       ]
     }
   ]
-}</script>
+}
+</script>
+
 </head><body><a class="skip" href="#contenuto">Vai al contenuto</a>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="index.html" aria-label="Dr. Paladino — Homepage"><span class="brand-name">Dr. Paladino</span><span class="brand-specialty">Piede e caviglia · Milano</span></a>
