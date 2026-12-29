@@ -97,35 +97,132 @@ html:not(.js) #toggle{display:none}
 @media(max-width:380px){h1{font-size:9.55vw}.kicker:before{width:20px}}
 @media(min-width:741px) and (max-width:1100px){.hero{background-position:center,60% center}.hero .intro{max-width:41vw}}
 </style>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Person",
       "@id": "https://drpaladino.com/#person",
       "name": "Ricardo Paladino Marques de Paula",
+      "givenName": "Ricardo",
+      "familyName": "Paladino Marques de Paula",
       "honorificPrefix": "Dr.",
-      "url": "https://drpaladino.com/",
+      "alternateName": [
+        "Ricardo Paladino",
+        "Dr. Ricardo Paladino",
+        "Ricardo Paladino MP",
+        "Dr. Ricardo Paladino Marques de Paula"
+      ],
+      "url": "https://drpaladino.com/chi-sono.html",
       "jobTitle": "Medico specializzando in Ortopedia e Traumatologia",
-      "description": "Medico specializzando in Ortopedia e Traumatologia presso l'Università degli Studi di Milano, con particolare interesse nelle patologie del piede e della caviglia.",
+      "description": "Ricardo Paladino è un medico specializzando in Ortopedia e Traumatologia presso l'Università degli Studi di Milano, con una formazione internazionale in Italia, Brasile e Stati Uniti e particolare interesse per le patologie e la chirurgia del piede e della caviglia.",
+      "knowsLanguage": [
+        "it",
+        "pt",
+        "en",
+        "es"
+      ],
       "knowsAbout": [
         "Ortopedia e Traumatologia",
         "Ortopedia del piede e della caviglia",
-        "Patologie del piede",
-        "Patologie della caviglia",
-        "Traumatologia del piede e della caviglia"
+        "Chirurgia del piede e della caviglia",
+        "Traumatologia del piede e della caviglia",
+        "Artroscopia di caviglia",
+        "Biomeccanica del piede",
+        "Patologie dell'avampiede",
+        "Alluce valgo",
+        "Instabilità cronica di caviglia",
+        "Lesioni osteocondrali dell'astragalo",
+        "Fratture di caviglia",
+        "Fascite plantare",
+        "Tendinopatia achillea",
+        "Traumatologia sportiva"
       ],
       "alumniOf": [
         {
           "@type": "CollegeOrUniversity",
-          "name": "Università degli Studi di Pavia"
+          "name": "Università degli Studi di Pavia",
+          "url": "https://www.unipv.it/"
         },
         {
           "@type": "CollegeOrUniversity",
-          "name": "Universidade Federal de Santa Catarina"
+          "name": "Universidade Federal de Santa Catarina",
+          "alternateName": "UFSC",
+          "url": "https://ufsc.br/"
         }
       ],
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Università degli Studi di Milano",
+        "alternateName": "Università Statale di Milano",
+        "url": "https://www.unimi.it/"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ricardo-paladino-mp"
+      ],
+      "subjectOf": {
+        "@id": "https://drpaladino.com/chi-sono.html#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drpaladino.com/chi-sono.html#webpage"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://drpaladino.com/#website",
+      "url": "https://drpaladino.com/",
+      "name": "Dr. Ricardo Paladino",
+      "alternateName": [
+        "Ricardo Paladino",
+        "Dr. Paladino"
+      ],
+      "description": "Sito professionale del Dr. Ricardo Paladino dedicato all'ortopedia e alla traumatologia del piede e della caviglia.",
+      "inLanguage": "it-IT",
+      "publisher": {
+        "@id": "https://drpaladino.com/#person"
+      },
+      "author": {
+        "@id": "https://drpaladino.com/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://drpaladino.com/#webpage",
+      "url": "https://drpaladino.com/",
+      "name": "Dr. Ricardo Paladino | Ortopedia Piede e Caviglia Milano",
+      "description": "Dr. Ricardo Paladino, medico specializzando in Ortopedia e Traumatologia a Milano. Formazione internazionale in Italia, Brasile e Stati Uniti e approfondimenti sulle patologie del piede e della caviglia.",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@id": "https://drpaladino.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://drpaladino.com/#person"
+      },
+      "author": {
+        "@id": "https://drpaladino.com/#person"
+      },
+      "publisher": {
+        "@id": "https://drpaladino.com/#person"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ortopedia del piede e della caviglia"
+        },
+        {
+          "@type": "Thing",
+          "name": "Chirurgia del piede e della caviglia"
+        },
+        {
+          "@type": "Thing",
+          "name": "Traumatologia del piede e della caviglia"
+        }
+      ]
+    }
+  ]
+}
+</script>
       "affiliation": {
         "@type": "CollegeOrUniversity",
         "name": "Università degli Studi di Milano"
